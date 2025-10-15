@@ -1,0 +1,29 @@
+<h1 class="text-center display-5">Register Here</h1>
+<div class="row justify-content-center">
+  <div class="col-sm-6">
+    <form (ngSubmit)="submitdata()">
+      <div class="mb-3">
+        <label for="nm" class="form-label">Name</label>
+        <input type="text" name="nm" class="form-control" id="nm" [(ngModel)]="reg.name">
+      </div>
+
+      <div class="mb-3">
+        <label for="exampleInputEmail" class="form-label">Email Id</label>
+        <input type="email" class="form-control" id="exampleInputEmail" [(ngModel)]="reg.emailid">
+      </div>
+
+      <div class="mb-3">
+        <label for="exampleInputPassword" class="form-label">Password</label>
+        <input type="password" class="form-control" id="exampleInputPassword" [(ngModel)]="reg.password">
+      </div>
+
+      <div class="mb-3">
+        <label for="exampleInputMobileNumber" class="form-label">Mobile Number</label>
+        <input type="tel" class="form-control" id="exampleInputMobileNumber" [(ngModel)]="reg.mobileno">
+      </div>
+
+      <button type="submit" class="btn btn-primary">Register</button>
+    </form>
+  </div>
+</div> 
+
